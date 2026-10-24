@@ -76,7 +76,7 @@
         <input
             type="text"
             id="search"
-            placeholder="Search coffee..."
+            placeholder="Search menu..."
         >
     </section>
 
@@ -88,14 +88,15 @@
 
         <span class="menu-label">Our Menu</span>
         <h2>Crafted with Passion</h2>
-        <p class="menu-intro">Choose from our selection of premium coffee drinks and beans, all prepared by expert baristas<br>and delivered fresh.</p>
+        <p class="menu-intro">Choose from our selection of premium coffee drinks, beans, and snacks, all prepared by expert baristas<br>and delivered fresh.</p>
 
-        <div class="category-tabs" role="group" aria-label="Coffee categories">
+        <div class="category-tabs" role="group" aria-label="Menu categories">
             <button type="button" class="category-tab active" data-category="all" aria-pressed="true">All</button>
             <button type="button" class="category-tab" data-category="hot" aria-pressed="false">Hot</button>
             <button type="button" class="category-tab" data-category="cold" aria-pressed="false">Cold</button>
             <button type="button" class="category-tab" data-category="beans" aria-pressed="false">Beans</button>
             <button type="button" class="category-tab" data-category="indian" aria-pressed="false">Indian</button>
+            <button type="button" class="category-tab" data-category="snacks" aria-pressed="false">Snacks</button>
         </div>
 
         <div id="divCoffeeContainer" class="coffee-container">
@@ -241,6 +242,102 @@
                 <h3>Masala Chai</h3>
                 <p>A fragrant, spiced black tea brewed with milk, water, sugar, and fresh aromatic herbs like ginger and cardamom.</p>
                 <p>₹90</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Fresh croissants">
+                <h3>Croissants</h3>
+                <p>Flaky, buttery pastries baked until golden and crisp.</p>
+                <p>₹180</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Muffins and scones">
+                <h3>Muffins &amp; Scones</h3>
+                <p>A choice of soft, freshly baked muffins or tender golden scones.</p>
+                <p>₹160</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Sweet rolls">
+                <h3>Sweet Rolls</h3>
+                <p>Soft, swirled rolls finished with a light, sweet glaze.</p>
+                <p>₹170</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Cookies and brownies">
+                <h3>Cookies &amp; Brownies</h3>
+                <p>Rich chocolate brownies and freshly baked cookies.</p>
+                <p>₹140</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Toasted bagels">
+                <h3>Bagels</h3>
+                <p>Chewy, toasted bagels served with a creamy spread.</p>
+                <p>₹180</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Breakfast sandwich">
+                <h3>Breakfast Sandwiches &amp; Wraps</h3>
+                <p>A hearty breakfast sandwich or wrap with egg, cheese, and fresh fillings.</p>
+                <p>₹240</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Avocado toast">
+                <h3>Toast Concepts</h3>
+                <p>Toasted artisan bread topped with fresh, savory ingredients.</p>
+                <p>₹170</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Yogurt and oats">
+                <h3>Yogurt &amp; Oats</h3>
+                <p>Creamy yogurt and oats layered with fruit and a touch of honey.</p>
+                <p>₹190</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Panini and sandwich">
+                <h3>Paninis &amp; Sandwiches</h3>
+                <p>Grilled paninis and sandwiches filled with cheese and fresh ingredients.</p>
+                <p>₹280</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Bowl of soup">
+                <h3>Soups</h3>
+                <p>A comforting bowl of seasonal soup, served warm.</p>
+                <p>₹200</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Fresh wrap">
+                <h3>Wraps</h3>
+                <p>A soft tortilla filled with crisp vegetables and a savory filling.</p>
+                <p>₹240</p>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+
+            <div class="coffee-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Fresh salad bowl">
+                <h3>Salads &amp; Bowls</h3>
+                <p>A fresh, colorful bowl of greens, vegetables, and wholesome toppings.</p>
+                <p>₹260</p>
                 <button class="add-cart">Add to Cart</button>
             </div>
 
