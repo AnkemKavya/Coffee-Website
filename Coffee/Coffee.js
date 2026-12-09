@@ -210,7 +210,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const existingItem = cartItems.find(item => item.name === name);
 
         if (existingItem) {
-            existingItem.quantity = (existingItem.quantity || 1) + 1;
+            existingItem.quantity = 1;
         } else {
             cartItems.push({ name, price, quantity: 1, image: imgSrc });
         }

@@ -1,0 +1,8 @@
+$kind: http-request
+name: https://healthyeluru.elurucoders.online/api/orders
+description: ""
+url: https://healthyeluru.elurucoders.online/api/orders?usernumber=9440878876
+method: GET
+queryParams:
+  usernumber: "9440878876"
+order: 1790243477639
