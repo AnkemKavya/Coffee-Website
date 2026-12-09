@@ -14,7 +14,7 @@ function updateCartDisplay() {
     const cartTotal = document.getElementById("cartTotal");
     const cartFooter = document.querySelector(".cart-footer");
 
-    cartCount = cartItems.reduce((sum, item) => sum + Number(item.quantity || 1), 0);
+    cartCount = cartItems.length;
 
     if (cart) {
         cart.textContent = cartCount;
@@ -199,7 +199,6 @@ document.addEventListener("DOMContentLoaded", () => {
         const button = event.target.closest(".add-cart");
 
         if (!button) return;
-        if (button.dataset.added === "true") return;
 
         const card = button.closest(".coffee-card");
         const name = card?.querySelector("h3")?.textContent?.trim() || "Coffee";
